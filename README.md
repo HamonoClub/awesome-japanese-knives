@@ -87,6 +87,7 @@ Education first, not unboxings.
 - [Korin — Chef's guide to Japanese knives](https://www.korin.com/best-chef-knives-japanese) — In-depth buyer/education guide (steel, Sakai forging, bevels).
 - [America's Test Kitchen — Best Gyuto](https://www.americastestkitchen.com/equipment_reviews/2648-the-best-gyuto) — Rigorous independent testing.
 - [Hamono Club — Types of Japanese knives](https://hamonoclub.com/tipos-de-cuchillos-japoneses-guia-completa/) — Independent Spanish-language editorial mapping every blade type by use; part of a three-site project ([Hamono Magazine](https://magazine.hamonoclub.com) for long-form culture and reviews, [Hamono Low Cost](https://lowcost.hamonoclub.com) for the budget tier).
+- [DurablePicks — Best Kitchen Knife Steel for Life, Graded Decade by Decade](https://durablepicks.com/kitchen/buy-it-for-life-kitchen-knife-steel/) — Era-by-era keeper-knife steel guide: what repeated regrinding removes over decades of ownership, how toughness and corrosion behavior age, and where VG-10 and powder steels fit.
 
 ## Tools
 
